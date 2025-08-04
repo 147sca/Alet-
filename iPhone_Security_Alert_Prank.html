@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>⚠️ iPhone Security Alert</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: black;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      color: white;
+      text-align: center;
+    }
+    .alert-container {
+      margin-top: 20vh;
+      padding: 20px;
+      background-color: #1e0000;
+      border: 2px solid red;
+      box-shadow: 0 0 20px red;
+      animation: pulse 2s infinite;
+      width: 90%;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+    }
+    h1 {
+      color: red;
+      font-size: 24px;
+    }
+    p {
+      font-size: 16px;
+      margin: 10px 0;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px red; }
+      50% { box-shadow: 0 0 30px red; }
+      100% { box-shadow: 0 0 10px red; }
+    }
+  </style>
+</head>
+<body>
+  <div class="alert-container">
+    <h1>🔒 iPhone Security Breach Detected!</h1>
+    <p>Malicious activity has been detected on your device.</p>
+    <p>iCloud Keychain exposed • Camera accessed • Banking apps infected</p>
+    <p>Please do not turn off your phone or leave this page.</p>
+    <p>Apple Support has been notified.</p>
+  </div>
+
+  <audio id="alertSound" autoplay>
+    <source src="https://www.soundjay.com/button/beep-07.wav" type="audio/wav">
+  </audio>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById('alertSound').play();
+    }, 3000);
+  </script>
+</body>
+</html>
